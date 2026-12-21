@@ -5,7 +5,7 @@ let pontuacao = 0;
 // Busca as perguntas na API
 async function carregarQuiz() {
   try {
-    const resposta = await fetch("http://apiquizmongodb.vercel.app/api/perguntas");
+    const resposta = await fetch("https://apiquizmongodb.vercel.app/api/perguntas");
     perguntas = await resposta.json();
     exibirPergunta();
   } catch (erro) {
@@ -89,7 +89,7 @@ async function salvarPontuacao() {
 
 async function carregarRanking() {
   try {
-    const resposta = await fetch("http://apiquizmongodb.vercel.app/api/ranking");
+    const resposta = await fetch("https://apiquizmongodb.vercel.app/api/ranking");
     const ranking = await resposta.json();
     const lista = document.getElementById("lista-ranking");
 
